@@ -1,1 +1,1 @@
-![Canva](https://github.com/ProjetoModelagem/Was-I-Hacked-/Was-I-Hacked.png)
+![Canva](https://github.com/ProjetoModelagem/Was-I-Hacked-/blob/main/Was%20I%20Hacked%20Canva.png)
