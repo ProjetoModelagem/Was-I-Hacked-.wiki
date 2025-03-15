@@ -2,4 +2,4 @@
 segurança atual.
 
 # Modelo To Be
-![](https://github.com/ProjetoModelagem/Was-I-Hacked-/blob/main/Gestao%de%Software.jpg)
+![](https://github.com/ProjetoModelagem/Was-I-Hacked-/blob/main/Gestao%20de%20Software.jpg)
