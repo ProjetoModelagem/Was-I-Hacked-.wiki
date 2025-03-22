@@ -1,5 +1,3 @@
-## Estimativa de Complexidade (PUC)
-
 ### Parâmetros (por caso de uso):
 - Tipo de interação: 3 - complexa
 - Regras de negócio: 2 - média
