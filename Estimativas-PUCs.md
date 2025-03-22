@@ -1,8 +1,12 @@
-### Parâmetros (por caso de uso):
-- Tipo de interação: 3 - complexa
-- Regras de negócio: 2 - média
-- Entidades manipuladas: 2 - média
-- Tipo de manipulação: 3 complexa
+Para cada caso de uso, usamos 4 critérios para calcular a complexidade:
+
+| Critério                     | Valor Usado | Justificativa                                      |
+|-----------------------------|-------------|----------------------------------------------------|
+| Tipo de interação           | 3           | O usuário interage via interface gráfica           |
+| Regras de negócio           | 2           | Cada funcionalidade tem 2 ou 3 regras              |
+| Entidades manipuladas       | 2           | Cada caso envolve 2 ou 3 entidades                 |
+| Tipo de manipulação de dados| 3           | Dados são atualizados                              |
+
 
 **PNA por UC = 3 + 2 + 2 + 3 = 10**
 
