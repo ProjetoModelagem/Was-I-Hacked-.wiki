@@ -16,10 +16,10 @@
 ## Estimativa de Complexidade (PUC)
 
 ### Parâmetros (por caso de uso):
-- Tipo de interação: 3 (interface gráfica - complexa)
-- Regras de negócio: 2 (2 a 3 regras - média)
-- Entidades manipuladas: 2 (2 a 3 entidades - média)
-- Tipo de manipulação: 3 (atualizar - complexa)
+- Tipo de interação: 3 - complexa
+- Regras de negócio: 2 - média
+- Entidades manipuladas: 2 - média
+- Tipo de manipulação: 3 complexa
 
 **PNA por UC = 3 + 2 + 2 + 3 = 10**
 
@@ -28,9 +28,9 @@
 - **Fator de Ajuste (DA)** = 18
 - **Coeficiente de Complexidade (C)** = 1
 
-**PA = PNA × C = 40 × 1 = 40**
+**PA = 40 × 1 = 40**
 
-**PUC = (PA × DA) ÷ 36 = (40 × 18) ÷ 36 = 720 ÷ 36 = 20**
+**PUC = (40 × 18) ÷ 36 = 720 ÷ 36 = 20**
 
 ---
 
@@ -41,7 +41,7 @@
 - **Jornada: 8 horas/dia**
 
 ### Prazo
-- Total de horas / (3 pessoas × 8 horas/dia) = 400 ÷ 24 = **16,67 dias úteis (~17 dias)**
+- 400 horas ÷ 24 horas = **20 dias úteis**
 
 ### Custo
 - 400 horas × R$ 70,00 = **R$ 28.000,00**
@@ -83,5 +83,3 @@
 | H4 - Upload de base de dados | | | |
 
 ---
-
-**Repositório**: [Was I Hacked? - GitHub](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Backlog-do-Projeto)
