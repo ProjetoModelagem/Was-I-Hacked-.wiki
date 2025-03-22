@@ -1,11 +1,20 @@
-Para cada caso de uso, usamos 4 critérios para calcular a complexidade:
+## 1. Pontos Não Ajustados (PNA)
 
-| Critério                     | Valor Usado | Justificativa                                      |
-|-----------------------------|-------------|----------------------------------------------------|
-| Tipo de interação           | 3           | O usuário interage via interface gráfica           |
-| Regras de negócio           | 2           | Cada funcionalidade tem 2 ou 3 regras              |
-| Entidades manipuladas       | 2           | Cada caso envolve 2 ou 3 entidades                 |
-| Tipo de manipulação de dados| 3           | Dados são atualizados                              |
+Para cada caso de uso usamos 4 critérios para calcular a complexidade, com base na interação com o sistema, regras envolvidas, entidades manipuladas e tipo de manipulação de dados.
+
+| Critério                     | Valor Usado | Justificativa                                                                 |
+|-----------------------------|-------------|-------------------------------------------------------------------------------|
+| Tipo de interação           | 3           | Todas as funcionalidades envolvem interação direta do usuário com interface gráfica web. |
+| Regras de negócio           | 2           | Cada caso possui 2 a 3 regras, como validação de credenciais, cadastro de alertas e exibição condicional de resultados. |
+| Entidades manipuladas       | 2           | Os casos de uso interagem com entidades como `Usuário`, `Alerta`, `Vazamento`, `Base de Dados`. |
+| Tipo de manipulação de dados| 3           | O sistema realiza **atualizações** e **cadastros** (ex: upload de bases, criação de alertas, verificação de credenciais). |
+
+**PNA por UC = 3 + 2 + 2 + 3 = 10 pontos**
+
+Como temos **4 funcionalidades** descritas no backlog (H1 a H4), temos:
+
+**PNA Total = 10 × 4 = 40**
+
 
 
 **PNA por UC = 3 + 2 + 2 + 3 = 10**
