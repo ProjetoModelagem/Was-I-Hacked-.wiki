@@ -42,7 +42,7 @@ Como temos **4 funcionalidades** descritas no backlog (H1 a H4), temos:
 ### Custo
 - 400 horas × R$ 70,00 = **R$ 28.000,00**
 
-# Quadro Kanban - Was I Hacked?
+# Quadro Kanban
 
 ## To Do
 - [ ] H2: Cadastro de e-mail para receber alertas (Prioridade: Média)
