@@ -2,8 +2,6 @@
 
 ## 1. Itens de Configuração (ICs) do Projeto
 
-Abaixo estão os principais Itens de Configuração (ICs) identificados para o projeto:
-
 | ID  | Tipo                             | Descrição                                                   |
 |-----|----------------------------------|-------------------------------------------------------------|
 | IC01 | Documento                       | Backlog do Produto (histórias H1 a H4 com critérios)        |
