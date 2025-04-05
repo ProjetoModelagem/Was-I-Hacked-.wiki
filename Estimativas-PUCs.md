@@ -12,7 +12,7 @@
 
 ---
 
-## Estimativa de PUC
+# Estimativa de PUC
 
 ### Cálculo de Esforço Total
 PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
@@ -31,7 +31,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 
 ---
 
-## Detalhamento dos Casos de Uso
+# Detalhamento dos Casos de Uso
 
 ### UC01: Inserir Credencial
 **Tipo de interação:** Simples com validação de entrada  
