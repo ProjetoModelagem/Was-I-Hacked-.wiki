@@ -7,9 +7,9 @@ O Was I Hacked? é uma aplicação web criada para ajudar usuários a verificare
 ## Time de Desenvolvimento
 A seguir, os integrantes que atuaram diretamente no desenvolvimento do Was I Hacked?:
 
-[Seu Nome Aqui]
-
-[Outros integrantes, se houver]
+- Gustavo das Flores Lima
+- Kaique da Silva Fernandes
+- Guilherme de Abreu Guimarães
 
 ## Processo de Trabalho
 A organização do projeto segue uma metodologia ágil, permitindo entregas constantes e ajustes rápidos ao longo do ciclo de desenvolvimento. As etapas principais incluem:
