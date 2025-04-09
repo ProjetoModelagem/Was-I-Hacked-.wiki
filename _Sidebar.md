@@ -1,4 +1,4 @@
-# PGBR
+# Was I Hacked
 
 ## Projeto
 - 🏡 [Home](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki)
