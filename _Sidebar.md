@@ -2,7 +2,6 @@
 
 ## Projeto
 - 🏡 [Home](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki)
-- 📚 [Definição de projeto](#)
 - 🤝 [Equipe](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Equipe)
 
 ## Iniciação
