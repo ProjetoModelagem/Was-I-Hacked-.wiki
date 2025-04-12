@@ -36,7 +36,8 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 ### UC01: Inserir Credencial
 **Tipo de interação:** Simples com validação de entrada  
 **Regras de Negócio:**  
-- O usuário deve fornecer e confirmar uma credencial (e-mail, telefone, etc.).  
+- O sistema deve validar se a credencial inserida segue um formato aceitável.
+- Se a credencial for inválida, um erro deve ser retornado ao usuário.  
 **Entidades:** Usuário  
 **Tipo de manipulação:** Criação e validação de entrada no sistema  
 
@@ -45,7 +46,8 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 ### UC02: Iniciar Varredura OSINT  
 **Tipo de interação:** Média, com comunicação externa (API)  
 **Regras de Negócio:**  
-- A varredura só pode ser iniciada com credencial válida.  
+- O sistema deve iniciar a varredura de credenciais em diversas fontes OSINT.
+- A API deve coletar e armazenar temporariamente os resultados das buscas.
 **Entidades:** Usuário, API de verificação  
 **Tipo de manipulação:** Requisição e recebimento de dados externos  
 
@@ -63,7 +65,8 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 ### UC04: Classificar Nível de Risco  
 **Tipo de interação:** Complexa, com lógica de negócio envolvida  
 **Regras de Negócio:**  
-- A classificação depende da análise dos tipos de vazamentos identificados.  
+- O sistema deve categorizar os vazamentos detectados em níveis de risco: leve, moderado e crítico.
+- Classificação deve ser baseada na quantidade e origem dos dados vazados.  
 **Entidades:** Resultados, Sistema  
 **Tipo de manipulação:** Análise e categorização  
 
@@ -72,6 +75,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 ### UC05: Visualizar Resultados  
 **Tipo de interação:** Simples  
 **Regras de Negócio:**  
-- Somente usuários autenticados podem acessar os resultados.  
+- Com base no nível de risco identificado, o sistema deve sugerir medidas corretivas, como trocar senhas, ativação de autenticação multifator e remoção de contas expostas.
+- O sistema deve exibir ao usuário os detalhes do vazamento de forma clara e objetiva.
 **Entidades:** Usuário, Resultados  
 **Tipo de manipulação:** Leitura e exibição de dados  
