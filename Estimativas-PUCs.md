@@ -1,5 +1,5 @@
 # Diagrama de Casos de Uso
-![](https://github.com/ProjetoModelagem/Was-I-Hacked-/blob/main/Casos.png)
+![image](https://github.com/user-attachments/assets/8f1aa5c6-b5fd-46cb-b079-502646f5763f)
 ## Tipo de Interação e Casos de Uso
 
 | Caso de Uso                          | Tipo de Interação | Regras de Negócio                                                                 | Entidades                        | Tipo de Manipulação                         | Total PNAs | Coeficiente | PA  | DA  | PUC  |
