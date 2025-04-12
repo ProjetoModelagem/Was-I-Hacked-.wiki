@@ -21,12 +21,12 @@
 | R1       | Média         | Alto    | Alta Importância   |
 | R2       | Alta          | Alto    | Alta Importância   |
 | R3       | Média         | Médio   | Média Importância  |
-| R4       | Média         | Médio   | Média Importância  |
-| R5       | Média         | Alto    | Alta Importância   |
+| R4       | Baixa         | Alto   | Alta Importância  |
+| R5       | Baixa         | Alto    | Alta Importância   |
 | R6       | Alta          | Médio   | Alta Importância   |
 | R7       | Média         | Alto    | Alta Importância   |
-| R8       | Baixa         | Alto    | Média Importância  |
-| R9       | Média         | Médio   | Média Importância  |
+| R8       | Baixa         | Alto    | Alta Importância  |
+| R9       | Baixa         | Baixa   | Alta Importância  |
 
 ---
 
