@@ -34,7 +34,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 # Detalhamento dos Casos de Uso
 
 ### UC01: Inserir Credencial
-**Tipo de interação:** Simples com validação de entrada  
+**Tipo de interação:** Complexa 
 **Regras de Negócio:**  
 - O sistema deve validar se a credencial inserida segue um formato aceitável.
 - Se a credencial for inválida, um erro deve ser retornado ao usuário.  
@@ -44,7 +44,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 ---
 
 ### UC02: Iniciar Varredura OSINT  
-**Tipo de interação:** Média, com comunicação externa (API)  
+**Tipo de interação:** Simples  
 **Regras de Negócio:**  
 - O sistema deve iniciar a varredura de credenciais em diversas fontes OSINT.
 - A API deve coletar e armazenar temporariamente os resultados das buscas.
@@ -54,7 +54,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 ---
 
 ### UC03: Compilar e Processar Resultados  
-**Tipo de interação:** Média, com armazenamento e transformação de dados  
+**Tipo de interação:** Média
 **Regras de Negócio:**  
 - Os dados devem ser processados automaticamente com base nos resultados da API.  
 **Entidades:** Resultados, Sistema  
@@ -63,7 +63,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 ---
 
 ### UC04: Classificar Nível de Risco  
-**Tipo de interação:** Complexa, com lógica de negócio envolvida  
+**Tipo de interação:** Média 
 **Regras de Negócio:**  
 - O sistema deve categorizar os vazamentos detectados em níveis de risco: leve, moderado e crítico.
 - Classificação deve ser baseada na quantidade e origem dos dados vazados.  
@@ -73,7 +73,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 ---
 
 ### UC05: Visualizar Resultados  
-**Tipo de interação:** Simples  
+**Tipo de interação:** Complexa 
 **Regras de Negócio:**  
 - Com base no nível de risco identificado, o sistema deve sugerir medidas corretivas, como trocar senhas, ativação de autenticação multifator e remoção de contas expostas.
 - O sistema deve exibir ao usuário os detalhes do vazamento de forma clara e objetiva.
