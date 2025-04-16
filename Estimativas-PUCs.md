@@ -25,7 +25,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 
 ## Custo Estimado
 
-**Custo Total = 554,4 horas × R$70,00 = R$38.808,00**
+**Custo Total = 554,4 horas × R$70,00 = R$38.807,00**
 
 **Custo total com 4 pessoas = R$38.808,00 × 4 = R$155.232,00**
 
