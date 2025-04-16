@@ -4,11 +4,11 @@
 
 | Caso de Uso                          | Tipo de Interação | Regras de Negócio                                                                 | Entidades                        | Tipo de Manipulação                         | Total PNAs | Coeficiente | PA  | DA  | PUC  |
 |-------------------------------------|-------------------|-----------------------------------------------------------------------------------|----------------------------------|----------------------------------------------|------------|-------------|-----|-----|------|
-| UC01: Inserir credencial           | 3                 | O usuário deve fornecer uma credencial válida.                                    | Usuário                          | Inserção de credencial                       | 10         | 1           | 10  | 20  | 5.5  |
-| UC02: Iniciar varredura OSINT      | 1                 | A credencial deve estar presente e ser válida.                                   | Usuário, Sistema de Varredura    | Início de processo de verificação externa    | 10         | 1           | 10  | 20  | 5.5  |
-| UC03: Compilar e processar dados   | 2                 | Dados devem ser coletados e armazenados de forma segura.                         | Resultados, API                  | Compilação e armazenamento de dados          | 12         | 1           | 12  | 20  | 6.6  |
-| UC04: Classificar nível de risco   | 2                 | Classificação baseada em critérios definidos pela plataforma.                    | Resultados, Sistema              | Análise e atribuição de nível de risco       | 14         | 1           | 14  | 20  | 7.7  |
-| UC05: Visualizar resultados        | 3                 | O usuário deve ter realizado ao menos uma varredura para visualizar os resultados.| Usuário, Resultados              | Exibição dos dados processados               | 10         | 1           | 10  | 20  | 5.5  |
+| UC01: Inserir credencial           | 3                 | 2                                    | 1                         | Inserção de credencial                       | 10         | 1           | 10  | 18  | 5.5  |
+| UC02: Iniciar varredura OSINT      | 1                 | 2                                   |2    | Início de processo de verificação externa    | 10         | 1           | 10  | 18  | 5.5  |
+| UC03: Compilar e processar dados   | 2                 | 1                         | 1                  | Compilação e armazenamento de dados          | 12         | 1           | 12  | 18  | 6.6  |
+| UC04: Classificar nível de risco   | 2                 | 2                    | 1              | Análise e atribuição de nível de risco       | 14         | 1           | 14  | 18  | 7.7  |
+| UC05: Visualizar resultados        | 3                 | 2| 2              | Exibição dos dados processados               | 10         | 1           | 10  | 18  | 5.5  |
 
 ---
 
@@ -17,17 +17,17 @@
 ### Cálculo de Esforço Total
 PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 
-**Esforço total (em horas)** = 30.8 PUC × 20 horas/PUC = **616 horas**
+**Esforço total (em horas)** = 30.8 PUC × 18 horas/PUC = **554,4 horas**
 
 ### Cálculo de dias de trabalho
-***Dias de trabalho = 616 horas / (3 pessoas × 8 horas/dia) = 25,67 dias ≈ 26 dias***
+***Dias de trabalho = 616 horas / (3 pessoas × 8 horas/dia) ≈ 23 dias***
 
 
 ## Custo Estimado
 
-**Custo Total = 616 horas × R$80,00 = R$49.280**
+**Custo Total = 554,4 horas × R$80,00 = R$38.808,00**
 
-**Custo total com 4 pessoas = R$49.280 × 4 = R$197.120**
+**Custo total com 4 pessoas = R$38.808,00 × 4 = R$155.232,00**
 
 ---
 
@@ -48,7 +48,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 **Regras de Negócio:**  
 - O sistema deve iniciar a varredura de credenciais em diversas fontes OSINT.
 - A API deve coletar e armazenar temporariamente os resultados das buscas.
-**Entidades:** Usuário, API de verificação  
+**Entidades:** Usuário, API Was I Hacked 
 **Tipo de manipulação:** Requisição e recebimento de dados externos  
 
 ---
@@ -57,7 +57,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 **Tipo de interação:** Média  
 **Regras de Negócio:**  
 - Os dados devem ser processados automaticamente com base nos resultados da API.  
-**Entidades:** Resultados, Sistema  
+**Entidades:** Resultados  
 **Tipo de manipulação:** Armazenamento e processamento de dados coletados  
 
 ---
@@ -67,7 +67,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 **Regras de Negócio:**  
 - O sistema deve categorizar os vazamentos detectados em níveis de risco: leve, moderado e crítico.
 - Classificação deve ser baseada na quantidade e origem dos dados vazados.  
-**Entidades:** Resultados, Sistema  
+**Entidades:** Resultados
 **Tipo de manipulação:** Análise e categorização  
 
 ---
