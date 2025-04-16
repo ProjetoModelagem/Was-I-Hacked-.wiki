@@ -48,7 +48,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 **Regras de Negócio:**  
 - O sistema deve iniciar a varredura de credenciais em diversas fontes OSINT.
 - A API deve coletar e armazenar temporariamente os resultados das buscas.            
-**Entidades:** Usuário, API Was I Hacked 
+**Entidades:** Usuário, API Was I Hacked      
 **Tipo de manipulação:** Requisição e recebimento de dados externos  
 
 ---
@@ -67,7 +67,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 **Regras de Negócio:**  
 - O sistema deve categorizar os vazamentos detectados em níveis de risco: leve, moderado e crítico.
 - Classificação deve ser baseada na quantidade e origem dos dados vazados.  
-**Entidades:** Resultados
+**Entidades:** Resultados          
 **Tipo de manipulação:** Análise e categorização  
 
 ---
