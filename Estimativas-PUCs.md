@@ -47,7 +47,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 **Tipo de interação:** Simples  
 **Regras de Negócio:**  
 - O sistema deve iniciar a varredura de credenciais em diversas fontes OSINT.
-- A API deve coletar e armazenar temporariamente os resultados das buscas.
+- A API deve coletar e armazenar temporariamente os resultados das buscas.            
 **Entidades:** Usuário, API Was I Hacked 
 **Tipo de manipulação:** Requisição e recebimento de dados externos  
 
@@ -76,6 +76,6 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 **Tipo de interação:** Complexa   
 **Regras de Negócio:**  
 - Com base no nível de risco identificado, o sistema deve sugerir medidas corretivas, como trocar senhas, ativação de autenticação multifator e remoção de contas expostas.
-- O sistema deve exibir ao usuário os detalhes do vazamento de forma clara e objetiva.
+- O sistema deve exibir ao usuário os detalhes do vazamento de forma clara e objetiva.        
 **Entidades:** Usuário, Resultados  
 **Tipo de manipulação:** Leitura e exibição de dados  
