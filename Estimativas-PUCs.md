@@ -8,7 +8,7 @@
 | UC02: Iniciar varredura OSINT      | 1                 | 2                                   |2    | 2    | 10         | 1           | 10  | 18  | 5.5  |
 | UC03: Compilar e processar dados   | 2                 | 1                         | 1                  | 2         | 12         | 1           | 12  | 18  | 6.6  |
 | UC04: Classificar nível de risco   | 2                 | 2                    | 1              | 3       | 14         | 1           | 14  | 18  | 7.7  |
-| UC05: Visualizar resultados        | 3                 | 2| 2              | 3               | 10         | 1           | 10  | 18  | 5.5  |
+| UC05: Visualizar resultados        | 3                 | 2| 2              | 1               | 10         | 1           | 10  | 18  | 5.5  |
 
 ---
 
