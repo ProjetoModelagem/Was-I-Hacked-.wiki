@@ -61,26 +61,39 @@ No projeto **Was I Hacked?**, os principais ICs definidos são:
 
 ## 4. Regras para Controle de Mudanças e Versionamento dos ICs
 
-### Versionamento
-- Uso do Git.
-- Padrão SemVer: `MAJOR.MINOR.PATCH`
-  - **MAJOR:** Mudanças incompatíveis.
-  - **MINOR:** Novas funcionalidades.
-  - **PATCH:** Correções e ajustes menores.
+### 4.1 Controle de Mudanças
+- Toda mudança deve ser registrada com:
+  - Descrição da alteração
+  - Autor da alteração
+  - Data da alteração
+  - Impacto da alteração
+- Mudanças em baseline exigem aprovação formal.
 
-### Branches
-- `main`: versão estável
-- `develop`: desenvolvimento contínuo
-- `feature/<nome>`: desenvolvimento de funcionalidades
-- `hotfix/<nome>`: correções emergenciais
+### 4.2 Controle de Versão
+- Git será usado para gerenciar as versões dos ICs.
+- Padrão de versionamento SemVer: `MAJOR.MINOR.PATCH`
+  - **MAJOR:** Mudanças incompatíveis com versões anteriores.
+  - **MINOR:** Novas funcionalidades adicionadas de forma compatível.
+  - **PATCH:** Correções de bugs ou pequenas melhorias.
 
-### Controle de Mudanças
-- Commits devem ser descritivos: `[tipo]: descrição`
-  - **feat:** Nova funcionalidade
-  - **fix:** Correção de bug
-  - **docs:** Documentação
-  - **refactor:** Refatoração
-- Pull Requests obrigatórios para integração.
-- Revisão por pelo menos um membro da equipe.
+### 4.3 Política de Branches
+- `main`: Versão estável e de produção.
+- `develop`: Versão de desenvolvimento contínuo.
+- `feature/<nome>`: Novas funcionalidades.
+- `hotfix/<nome>`: Correções urgentes em produção.
 
+### 4.4 Commits
+- Mensagens de commit devem ser descritivas no formato:
+  - `[tipo]: descrição`
+  - Exemplos:
+    - `feat: adicionar validação de email no cadastro`
+    - `fix: corrigir bug na autenticação`
+    - `docs: atualizar documentação de requisitos`
+    - `refactor: melhorar performance do endpoint de consulta`
+
+### 4.5 Auditorias de GCS
+- Auditorias periódicas serão realizadas para:
+  - Confirmar se todos os ICs estão corretos no repositório.
+  - Verificar se as baselines foram respeitadas.
+  - Validar a consistência da documentação e das entregas.
 
