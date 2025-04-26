@@ -7,7 +7,7 @@
 | Nome do IC                        | Justificativa                                                                                   | Autor    |
 |------------------------------------|-------------------------------------------------------------------------------------------------|----------|
 | Canva                 | Define o escopo inicial e os objetivos principais do projeto.                                   | GERENTE  |
-| Especificação de Requisitos        | Define claramente as funcionalidades e restrições do sistema.                                  | PO       |
+| Especificação de Requisitos Não Funcionais        | Define claramente as funcionalidades e restrições do sistema.                                  | PO       |
 | Análise de Riscos                  | Identifica e avalia riscos que possam impactar o projeto.                                        | GERENTE  |
 | Diagrama de Casos de Uso                    | Representam visualmente os fluxos de uso, arquitetura e estrutura do sistema.                   | DEV      |
 | Especificação das Regras de Negócio                              | Regra define uma diretriz para cada contexto específico de um negócio                                            | GERENTE
