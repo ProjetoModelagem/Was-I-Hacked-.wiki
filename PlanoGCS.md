@@ -9,7 +9,8 @@
 | Canva                 | Define o escopo inicial e os objetivos principais do projeto.                                   | GERENTE  |
 | Especificação de Requisitos        | Define claramente as funcionalidades e restrições do sistema.                                  | PO       |
 | Análise de Riscos                  | Identifica e avalia riscos que possam impactar o projeto.                                        | GERENTE  |
-| Diagramas (UML)                    | Representam visualmente os fluxos de uso, arquitetura e estrutura do sistema.                   | DEV      |
+| Diagrama de Casos de Uso                    | Representam visualmente os fluxos de uso, arquitetura e estrutura do sistema.                   | DEV      |
+| Especificação das Regras de Negócio                              | Regra define uma diretriz para cada contexto específico de um negócio                                            | GERENTE
 | To Be                              | Modelo que define o estado final desejado do sistema                                            | GERENTE
 | Plano de Gerenciamento de Configuração | Define processos para controle e versionamento dos ICs.                                       | GERENTE  |
 | Cronogramas                        | Planejam e monitoram os prazos de entrega e os marcos do projeto.                               | GERENTE  |
@@ -45,7 +46,6 @@
 ## 3. Regras para Organização dos ICs no Repositório
 
 - **Wiki:** Toda documentação do projeto.
-- **/Doc:** Outras documentações.
 - **/src:** Código-fonte organizado por camadas.
 - **/scripts:** Scripts auxiliares de automação.
 - **/diagrams:** Diagramas UML.
