@@ -2,28 +2,22 @@
 
 ## 1. Itens de Configuração (ICs)
 
-De acordo com o conceito de ICs, cada item precisa conter:
-- Nome do IC
-- Características do IC (autor, objetivo)
-- Descrição das alterações
-- Responsável pela revisão
-
 ### Tabela de Itens de Configuração
 
-| Nome do IC                        | Características (Autor, Objetivo)                                 | Descrição das Alterações         | Responsável pela Revisão      |
-|------------------------------------|-------------------------------------------------------------------|----------------------------------|-------------------------------|
-| Plano de Iniciação                 | Autor: Equipe Projeto | Objetivo: Definir escopo inicial e metas | Registro de alterações de escopo | Gerente de Projeto            |
-| Especificação de Requisitos        | Autor: Analista de Requisitos | Objetivo: Documentar requisitos do sistema | Atualizações de funcionalidades | PO (Product Owner)             |
-| Análise de Riscos                  | Autor: Equipe Técnica | Objetivo: Identificar e mitigar riscos | Revisões de novos riscos levantados | Gerente de Riscos             |
-| Diagramas (UML)                    | Autor: Arquiteto de Software | Objetivo: Representar fluxos e estrutura | Alterações de modelagem de processos | Arquiteto de Software          |
-| Plano de Projeto                   | Autor: Gerente de Projeto | Objetivo: Planejar atividades e recursos | Ajustes de cronograma e entregas | Gerente de Projeto             |
-| Plano de Gerenciamento de Configuração | Autor: Engenheiro de Configuração | Objetivo: Controlar versões e ICs | Atualizações no processo de controle | Engenheiro de Configuração    |
-| Cronogramas                        | Autor: Gerente de Projeto | Objetivo: Estabelecer prazos e marcos | Mudanças de datas e entregas | Gerente de Projeto             |
-| Código-fonte (Frontend e Backend)  | Autor: Desenvolvedores | Objetivo: Implementar funcionalidades | Commits e Pull Requests aceitos | Líder Técnico                  |
-| Scripts de Banco de Dados          | Autor: Desenvolvedores | Objetivo: Gerenciar estrutura de dados | Atualizações de tabelas e scripts | DBA (Administrador de Banco)   |
-| Configurações de Ambiente          | Autor: Equipe DevOps | Objetivo: Padronizar ambientes de execução | Mudanças de parâmetros de configuração | Especialista DevOps            |
-| Planos de Testes e Resultados       | Autor: QA (Testadores) | Objetivo: Validar a qualidade do sistema | Atualizações nos roteiros de teste | Líder de QA                    |
-| Logs de Execução                   | Autor: Sistema (Gerado automaticamente) | Objetivo: Registrar eventos do sistema | Atualização automática | Administrador de Sistema       |
+| Nome do IC                        | Justificativa                                                                                   | Autor    |
+|------------------------------------|-------------------------------------------------------------------------------------------------|----------|
+| Plano de Iniciação                 | Define o escopo inicial e os objetivos principais do projeto.                                   | GERENTE  |
+| Especificação de Requisitos        | Define claramente as funcionalidades e restrições do sistema.                                  | PO       |
+| Análise de Riscos                  | Identifica e avalia riscos que possam impactar o projeto.                                        | GERENTE  |
+| Diagramas (UML)                    | Representam visualmente os fluxos de uso, arquitetura e estrutura do sistema.                   | DEV      |
+| Plano de Projeto                   | Estrutura o cronograma, os recursos e as responsabilidades do projeto.                          | GERENTE  |
+| Plano de Gerenciamento de Configuração | Define processos para controle e versionamento dos ICs.                                       | GERENTE  |
+| Cronogramas                        | Planejam e monitoram os prazos de entrega e os marcos do projeto.                               | GERENTE  |
+| Código-fonte (Frontend e Backend)  | Implementa as funcionalidades descritas na especificação de requisitos.                        | DEV      |
+| Scripts de Banco de Dados          | Automatizam a criação e manutenção das estruturas do banco de dados.                            | DEV      |
+| Configurações de Ambiente          | Padronizam os ambientes de desenvolvimento, teste e produção.                                   | DEV      |
+| Planos de Testes e Resultados       | Validam a implementação correta das funcionalidades no sistema.                                | DEV      |
+| Logs de Execução                   | Registram eventos e falhas ocorridas no sistema em tempo de execução.                           | DEV      |
 
 ---
 
