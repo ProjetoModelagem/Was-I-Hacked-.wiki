@@ -16,7 +16,7 @@
 
 ***
 ## Execução
-- [Modelo To BE](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Modelos-TO-BE)
-- [Diagrama de Casos de Uso](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Diagrama-de-Casos-de-Uso)
-- [Especificação das Regras de Negócio](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Estimativas-PUCs)
+- 🖼️ [Modelo To BE](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Modelos-TO-BE)
+- 🖼️ [Diagrama de Casos de Uso](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Diagrama-de-Casos-de-Uso)
+- ⛷️ [Especificação das Regras de Negócio](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Estimativas-PUCs)
 ***
