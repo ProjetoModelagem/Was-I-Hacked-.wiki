@@ -23,6 +23,36 @@
 
 ## 3. Regras para Organização dos ICs no Repositório
 
+- **Wiki:** Toda documentação do projeto.
+- **/src:** Código-fonte organizado por camadas.
+- **/scripts:** Scripts auxiliares de automação.
+- **/diagrams:** Diagramas UML.
+- **/config:** Configurações de ambientes.
+- **/testes:** Plano e evidências de teste.
+- **/logs:** Registros de execução.
 
+## 4. Regras para Controle de Mudanças e Versionamento dos ICs
+
+### Versionamento
+- Uso do Git.
+- Padrão SemVer: `MAJOR.MINOR.PATCH`
+  - **MAJOR:** Mudanças incompatíveis.
+  - **MINOR:** Novas funcionalidades.
+  - **PATCH:** Correções e ajustes menores.
+
+### Branches
+- `main`: versão estável
+- `develop`: desenvolvimento contínuo
+- `feature/<nome>`: desenvolvimento de funcionalidades
+- `hotfix/<nome>`: correções emergenciais
+
+### Controle de Mudanças
+- Commits devem ser descritivos: `[tipo]: descrição`
+  - **feat:** Nova funcionalidade
+  - **fix:** Correção de bug
+  - **docs:** Documentação
+  - **refactor:** Refatoração
+- Pull Requests obrigatórios para integração.
+- Revisão por pelo menos um membro da equipe.
 
 
