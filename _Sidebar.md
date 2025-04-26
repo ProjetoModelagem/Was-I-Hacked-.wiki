@@ -16,8 +16,8 @@
 
 ***
 ## Execução
-- [Modelo To BE](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/PlanoGCS)
-- [Diagrama de Casos de Uso](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Modelos-TO-BE)
+- [Modelo To BE](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Modelos-TO-BE)
+- [Diagrama de Casos de Uso](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Diagrama-de-Casos-de-Uso)
 - [Especificação das Regras de Negócio, Esforço e Custo](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Estimativas-PUCs)
 - [Especificação de Requisitos não funcionais](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Riscos)
 - [Orçamento e Quadro Kanban](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Quadro-Kanban-e-Cronograma)
