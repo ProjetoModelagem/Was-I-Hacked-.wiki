@@ -45,6 +45,7 @@
 ## 3. Regras para Organização dos ICs no Repositório
 
 - **Wiki:** Toda documentação do projeto.
+- **/Doc:** Outras documentações.
 - **/src:** Código-fonte organizado por camadas.
 - **/scripts:** Scripts auxiliares de automação.
 - **/diagrams:** Diagramas UML.
