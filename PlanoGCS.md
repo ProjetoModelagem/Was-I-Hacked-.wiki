@@ -18,8 +18,8 @@
 
 **Exemplos:**
 - `DOC_RequisitosFuncionais_v1.0.pdf`
-- `SRC_Backend_Autenticacao_v1.2.py`
-- `DIAG_CasoDeUso_Verificacao_v1.0.png`
+- `SRC_Backend_v1.2.py`
+- `DIAG_CasoDeUso_v1.0.png`
 
 ## 3. Regras para Organização dos ICs no Repositório
 
