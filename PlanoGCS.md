@@ -10,7 +10,7 @@
 | Especificação de Requisitos        | Define claramente as funcionalidades e restrições do sistema.                                  | PO       |
 | Análise de Riscos                  | Identifica e avalia riscos que possam impactar o projeto.                                        | GERENTE  |
 | Diagramas (UML)                    | Representam visualmente os fluxos de uso, arquitetura e estrutura do sistema.                   | DEV      |
-| Plano de Projeto                   | Estrutura o cronograma, os recursos e as responsabilidades do projeto.                          | GERENTE  |
+| To Be                              | Modelo que define o estado final desejado do sistema                                            | GERENTE
 | Plano de Gerenciamento de Configuração | Define processos para controle e versionamento dos ICs.                                       | GERENTE  |
 | Cronogramas                        | Planejam e monitoram os prazos de entrega e os marcos do projeto.                               | GERENTE  |
 | Código-fonte (Frontend e Backend)  | Implementa as funcionalidades descritas na especificação de requisitos.                        | DEV      |
