@@ -6,7 +6,7 @@
 
 | Nome do IC                        | Justificativa                                                                                   | Autor    |
 |------------------------------------|-------------------------------------------------------------------------------------------------|----------|
-| Plano de Iniciação                 | Define o escopo inicial e os objetivos principais do projeto.                                   | GERENTE  |
+| Canva                 | Define o escopo inicial e os objetivos principais do projeto.                                   | GERENTE  |
 | Especificação de Requisitos        | Define claramente as funcionalidades e restrições do sistema.                                  | PO       |
 | Análise de Riscos                  | Identifica e avalia riscos que possam impactar o projeto.                                        | GERENTE  |
 | Diagramas (UML)                    | Representam visualmente os fluxos de uso, arquitetura e estrutura do sistema.                   | DEV      |
@@ -36,7 +36,6 @@
 - **Códigos:** `SRC_<Módulo>_<Função>_v<versão>.<extensão>`
 - **Scripts:** `SCRIPT_<Objetivo>_v<versão>.<extensão>`
 - **Diagramas:** `DIAG_<Tipo>_<Descrição>_v<versão>.<extensão>`
-- **Outros Artefatos:** `ART_<Descrição>_v<versão>.<extensão>`
 
 **Exemplos:**
 - `DOC_RequisitosFuncionais_v1.0.pdf`
