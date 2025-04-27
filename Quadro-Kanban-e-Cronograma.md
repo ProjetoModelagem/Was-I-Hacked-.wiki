@@ -1,5 +1,5 @@
 # Quadro Kanban
-![](https://github.com/ProjetoModelagem/Was-I-Hacked-/blob/main/Kanban.png)
+![](https://github.com/user-attachments/assets/49ed8a43-37d1-4779-8b9e-2d6b0e0b8fb4)
 # Cronograma de Custo
 ![](https://github.com/user-attachments/assets/df80ecff-708a-4eba-ae1f-f17275f11467)
 # Cronograma
