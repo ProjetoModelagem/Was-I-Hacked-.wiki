@@ -20,7 +20,7 @@ PUC Total = 5.5 + 5.5 + 6.6 + 7.7 + 5.5 = **30.8**
 **Esforço total (em horas)** = 30.8 PUC × 18 horas/PUC = **554,4 horas**
 
 ### Cálculo de dias de trabalho
-***Dias de trabalho = 616 horas / (3 pessoas × 8 horas/dia) ≈ 23 dias***
+***Dias de trabalho = 554,4 horas / (3 pessoas × 8 horas/dia) ≈ 23 dias***
 
 
 ## Custo Estimado
