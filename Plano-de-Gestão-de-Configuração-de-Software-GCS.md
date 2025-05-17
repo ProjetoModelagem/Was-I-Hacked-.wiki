@@ -20,7 +20,7 @@ Abaixo estão listados os principais artefatos que compõem os Itens de Configur
 | IC06 | Documento      | Quadro Kanban e Cronograma                             | [Quadro-Kanban-e-Cronograma](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Quadro-Kanban-e-Cronograma) |
 | IC07 | Código Fonte   | Scripts de backend (API OSINT, upload, análise)        | Diretório `/src/api` (planejado) |
 | IC08 | Código Fonte   | Interface Web (formulários de verificação, alertas)    | Diretório `/src/web` (planejado) |
-| IC09 | Diagrama       | Modelos TO BE e fluxos BPMN                            | (https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Modelos-TO-BE)  |
+| IC09 | Diagrama       | Modelos TO BE e fluxos BPMN                            | [Modelo-to-be](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Modelos-TO-BE)  |
 | IC10 | Documento      | Regras de Negócio                                      | [Especificação-das-Regras-de-Negócio](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Especificação-das-Regras-de-Negócio) |
 
 ---
