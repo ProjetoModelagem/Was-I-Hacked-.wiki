@@ -6,7 +6,7 @@
 
 ## Iniciação
 - 🖼️ [Modelo Canvas](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Canva)
-<!-- - 🔍 [Definição de Projeto e Pesquisa de Reuso](https://github.com/brunaborelli/FEI-Projeto-PGBR/wiki/Definição-de-Projeto-e-Pesquisa-de-Reuso) -->
+- 🔍 [Definição de Projeto e Pesquisa de Reuso](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Definição-de-Projeto-e-Pesquisa-de-Reuso)
 ## Planejamento
 - ⏳ [Plano GCS](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/PlanoGCS)
 - 🧠 [Escopo do Projeto](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Backlog-do-Projeto)
