@@ -13,6 +13,7 @@
 - ⏳ [Estimativas de Complexidade, Esforço e Custo](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Estimativas-PUCs)
 - ⚠ [Identificar e Analisar Riscos](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Riscos)
 - 💲 [Orçamento e Quadro Kanban](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Quadro-Kanban-e-Cronograma)
+- ⏳ [Plano de Garantia de Qualidade] (https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Plano-de-Garantia-de-Qualidade)
 
 ***
 ## Execução
