@@ -1,3 +1,5 @@
+# 📦 Plano de Gestão de Configuração de Software (GCS)
+
 ## 🎯 Objetivo
 
 Este documento tem como objetivo estabelecer os procedimentos de gerenciamento de configuração de software do projeto **Was I Hacked?**, definindo os itens de configuração (ICs), diretrizes de identificação e versionamento, estrutura de repositório e controle de mudanças ao longo do desenvolvimento.
@@ -18,7 +20,7 @@ Abaixo estão listados os principais artefatos que compõem os Itens de Configur
 | IC06 | Documento      | Quadro Kanban e Cronograma                             | [Quadro-Kanban-e-Cronograma](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Quadro-Kanban-e-Cronograma) |
 | IC07 | Código Fonte   | Scripts de backend (API OSINT, upload, análise)        | Diretório `/src/api` (planejado) |
 | IC08 | Código Fonte   | Interface Web (formulários de verificação, alertas)    | Diretório `/src/web` (planejado) |
-| IC09 | Diagrama       | Modelos TO BE e fluxos BPMN                            | Wiki futura ou `/docs/diagramas` |
+| IC09 | Diagrama       | Modelos TO BE e fluxos BPMN                            | (https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Modelos-TO-BE)  |
 | IC10 | Documento      | Regras de Negócio                                      | [Especificação-das-Regras-de-Negócio](https://github.com/ProjetoModelagem/Was-I-Hacked-/wiki/Especificação-das-Regras-de-Negócio) |
 
 ---
