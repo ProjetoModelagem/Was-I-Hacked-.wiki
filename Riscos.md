@@ -18,15 +18,15 @@
 
 | Id Risco | Probabilidade | Impacto | Importância        |
 |----------|---------------|---------|--------------------|
-| R1       | Média         | Alto    | Alta Importância   |
+| R1       | Média         | Alto    | Média Importância   |
 | R2       | Alta          | Alto    | Alta Importância   |
 | R3       | Média         | Médio   | Média Importância  |
-| R4       | Baixa         | Alto   | Alta Importância  |
+| R4       | Baixa         | Alto   | Média Importância  |
 | R5       | Baixa         | Alto    | Alta Importância   |
-| R6       | Alta          | Médio   | Alta Importância   |
-| R7       | Média         | Alto    | Alta Importância   |
+| R6       | Alta          | Médio   | Média Importância   |
+| R7       | Média         | Alto    | Média Importância   |
 | R8       | Baixa         | Alto    | Alta Importância  |
-| R9       | Baixa         | Baixa   | Alta Importância  |
+| R9       | Baixa         | Baixa   | Baixa Importância  |
 
 ---
 
